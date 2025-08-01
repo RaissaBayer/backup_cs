@@ -12,3 +12,4 @@ C:\Users\LENOVO\Desktop\BootCampNET\C#\obj\Debug\net9.0\refint\C#.dll
 C:\Users\LENOVO\Desktop\BootCampNET\C#\obj\Debug\net9.0\C#.pdb
 C:\Users\LENOVO\Desktop\BootCampNET\C#\obj\Debug\net9.0\C#.genruntimeconfig.cache
 C:\Users\LENOVO\Desktop\BootCampNET\C#\obj\Debug\net9.0\ref\C#.dll
+C:\Users\LENOVO\Desktop\BootCampNET\C#\obj\Debug\net9.0\C#.sourcelink.json

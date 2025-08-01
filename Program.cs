@@ -1,34 +1,24 @@
-﻿// OPERADORES LÓGICOS
-// operador OR (pipe, ||)
-bool maiorDeIdade = true;
-bool possuiAutorizacaoDoResponsavel = false;
-if (maiorDeIdade || possuiAutorizacaoDoResponsavel)
-{
-    Console.WriteLine("Entrada Liberada.");
-}
-else
-{
-    Console.WriteLine("Entrada não liberada.");
-}
-// operador AND (&&)
-bool possuiPresencaMin = true;
-double media = 7.5;
-if (possuiPresencaMin && media >= 7)
-{
-    Console.WriteLine("Aprovado");
-}
-else
-{
-    Console.WriteLine("Reprovado");
-}
-// operador NOT (!)
-bool choveu = false;
-bool estaTarde = false;
-if (!choveu && !estaTarde)
-{
-    Console.WriteLine("Vou pedalar");
-}
-else
-{
-    Console.WriteLine("Vou pedalar outro dia");
-}
+﻿using C_.Models;
+
+Calculadora calc = new Calculadora();
+
+calc.Somar(10, 30);
+calc.Subtrair(10, 30);
+calc.Multiplicar(10, 30);
+calc.Divisao(2, 2);
+calc.Potencia(2, 3);
+calc.Seno(30);
+calc.Cosseno(30);
+calc.Tangente(30);
+calc.RaizQuadrada(16);
+
+int numeroIncremento = 10;
+Console.WriteLine("Incrementando o 10");
+numeroIncremento++;  // Igual a numeroIncremento = numeroIncremento + 1;
+Console.WriteLine(numeroIncremento);
+
+int numeroDecremento = 20;
+Console.WriteLine("Decrementando o 20");
+numeroDecremento--;  // Igual a numeroDecremento = numeroDecremento - 1;
+Console.WriteLine(numeroDecremento);
+
