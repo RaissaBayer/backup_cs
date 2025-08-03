@@ -1,24 +1,34 @@
-﻿using C_.Models;
+﻿string opcao;
+while (true)
+{
+    Console.WriteLine("Digite a sua opção: ");
+    Console.WriteLine("1 - Cadastrar cliente");
+    Console.WriteLine("2 - Buscar cliente");
+    Console.WriteLine("3 - Apagar cliente");
+    Console.WriteLine("4 - Encerrar");
+    opcao = Console.ReadLine();
+    switch (opcao)
+    {
+        case "1":
+            Console.WriteLine("Cadastro de cliente");
+            break;
 
-Calculadora calc = new Calculadora();
+        case "2":
+            Console.WriteLine("Busca de cliente");
+            break;
 
-calc.Somar(10, 30);
-calc.Subtrair(10, 30);
-calc.Multiplicar(10, 30);
-calc.Divisao(2, 2);
-calc.Potencia(2, 3);
-calc.Seno(30);
-calc.Cosseno(30);
-calc.Tangente(30);
-calc.RaizQuadrada(16);
+        case "3":
+            Console.WriteLine("Apagar cliente");
+            break;
 
-int numeroIncremento = 10;
-Console.WriteLine("Incrementando o 10");
-numeroIncremento++;  // Igual a numeroIncremento = numeroIncremento + 1;
-Console.WriteLine(numeroIncremento);
+        case "4":
+            Console.WriteLine("Encerrar");
+            Environment.Exit(0);
+            break;
 
-int numeroDecremento = 20;
-Console.WriteLine("Decrementando o 20");
-numeroDecremento--;  // Igual a numeroDecremento = numeroDecremento - 1;
-Console.WriteLine(numeroDecremento);
+        default:
+            Console.WriteLine("Opção inválida");
+            break;
 
+    }
+}

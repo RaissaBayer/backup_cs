@@ -174,3 +174,88 @@ else
 {
     Console.WriteLine("Vou pedalar outro dia");
 }
+
+
+- CALCULADORA
+using C_.Models;
+Calculadora calc = new Calculadora();
+calc.Somar(10, 30);
+calc.Subtrair(10, 30);
+calc.Multiplicar(10, 30);
+calc.Divisao(2, 2);
+calc.Potencia(2, 3);
+calc.Seno(30);
+calc.Cosseno(30);
+calc.Tangente(30);
+calc.RaizQuadrada(16);
+int numeroIncremento = 10;
+Console.WriteLine("Incrementando o 10");
+numeroIncremento++;  // Igual a numeroIncremento = numeroIncremento + 1;
+Console.WriteLine(numeroIncremento);
+int numeroDecremento = 20;
+Console.WriteLine("Decrementando o 20");
+numeroDecremento--;  // Igual a numeroDecremento = numeroDecremento - 1;
+Console.WriteLine(numeroDecremento);
+
+int numero = 10;
+// ESTRUTURA DE REPETIÇÃO FOR
+for (int contador = 0; contador <= 10; contador++)
+{
+    Console.WriteLine($"{numero} * {contador} = {numero * contador}");
+}
+
+int numero = 10;
+int contador = 0;
+// ESTRUTURA DE REPETIÇÃO WHILE
+while (contador <= 10)
+{
+    Console.WriteLine($"{numero} * {contador} = {numero * contador}");
+    contador++;
+}
+o comando break também para o while em qualquer momento do código
+
+int soma = 0, numero = 0;
+// ESTRUTURA DE REPETIÇÃO DO WHILE
+do
+{
+    Console.WriteLine("Digite um número (0 para parar): ");
+    numero = Convert.ToInt32(Console.ReadLine());
+    soma += numero;
+} while (numero != 0); //como escrever diferente
+Console.WriteLine($"A soma dos números digitados é {soma}");
+
+
+string opcao;
+while (true)
+{
+    Console.WriteLine("Digite a sua opção: ");
+    Console.WriteLine("1 - Cadastrar cliente");
+    Console.WriteLine("2 - Buscar cliente");
+    Console.WriteLine("3 - Apagar cliente");
+    Console.WriteLine("4 - Encerrar");
+    opcao = Console.ReadLine();
+    switch (opcao)
+    {
+        case "1":
+            Console.WriteLine("Cadastro de cliente");
+            break;
+
+        case "2":
+            Console.WriteLine("Busca de cliente");
+            break;
+
+        case "3":
+            Console.WriteLine("Apagar cliente");
+            break;
+
+        case "4":
+            Console.WriteLine("Encerrar");
+            Environment.Exit(0);
+            break;
+
+        default:
+            Console.WriteLine("Opção inválida");
+            break;
+
+    }
+}
